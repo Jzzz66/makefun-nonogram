@@ -1,5 +1,11 @@
 # Nonogram Solver — make.fun「Build the best nonogram solver, 2 December 2026」
 
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/Jzzz66/makefun-nonogram/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/Jzzz66/makefun-nonogram/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+
+Entered on [make.fun](https://make.fun/bounty/nonogram-solver-01-run-20261202).
+
 ## 运行方式
 
 - 评分环境：`node /bot/main.ts`（Node 22）。程序读取输入目录（`MAKEFUN_INPUT_DIR` 或 `/input`）下所有 `puzzle.txt`，在输出目录（`MAKEFUN_OUTPUT_DIR` 或 `/output`）按实例子目录写 `solution.txt`。
